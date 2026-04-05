@@ -38,7 +38,18 @@ OF SUCH DAMAGE.
 #ifndef MAIN_H
 #define MAIN_H
 
+#include "gd32f30x.h"
+#include "systick.h"
+#include <stdio.h>
+#include "gd32f30x_adc.h"
+#include "pwm.h"
+#include "Timer.h"
+#include "GPIO.h"
+#include "USART.h"
+#include "adc.h"
+#include "dac.h"
+
 /* led spark function */
-void led_spark(void);
+void led_spark(void);//系统原本就有的
 
 #endif /* MAIN_H */
