@@ -154,7 +154,4 @@ void ADC0_1_IRQHandler(void)
 {
     /* clear the ADC interrupt or status flag */
     adc_interrupt_flag_clear(ADC1,ADC_INT_FLAG_WDE);
-    /* turn on LED2 */
-    gpio_bit_write(GPIOB, GPIO_PIN_5, SET);
-    data = 1;
 }

@@ -7,10 +7,12 @@
 */
 void rcu_config(void)
 {
-    /* 使能GPIOA时钟 */
+    /* 使能GPIO时钟 */
     rcu_periph_clock_enable(RCU_GPIOA);
-    /* 使能ADC0时钟 */
-    rcu_periph_clock_enable(RCU_ADC0);
+	rcu_periph_clock_enable(RCU_GPIOB);
+	rcu_periph_clock_enable(RCU_GPIOC);
+    /* 使能ADC1时钟 */
+    rcu_periph_clock_enable(RCU_ADC1);
     /* 使能定时器1时钟 */
     rcu_periph_clock_enable(RCU_TIMER1);
     /* 配置ADC时钟 */

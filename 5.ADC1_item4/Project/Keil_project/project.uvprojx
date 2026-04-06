@@ -579,14 +579,34 @@
               <FilePath>..\..\..\4.ADC0_item3\Project\USART.h</FilePath>
             </File>
             <File>
-              <FileName>RCU.c</FileName>
+              <FileName>rcu.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\..\..\4.ADC0_item3\Project\RCU.c</FilePath>
+              <FilePath>..\rcu.c</FilePath>
             </File>
             <File>
-              <FileName>RCU.h</FileName>
+              <FileName>rcu.h</FileName>
               <FileType>5</FileType>
-              <FilePath>..\..\..\4.ADC0_item3\Project\RCU.h</FilePath>
+              <FilePath>..\rcu.h</FilePath>
+            </File>
+            <File>
+              <FileName>adc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\adc.c</FilePath>
+            </File>
+            <File>
+              <FileName>adc.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\adc.h</FilePath>
+            </File>
+            <File>
+              <FileName>GPIO.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\GPIO.c</FilePath>
+            </File>
+            <File>
+              <FileName>GPIO.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\GPIO.h</FilePath>
             </File>
           </Files>
         </Group>

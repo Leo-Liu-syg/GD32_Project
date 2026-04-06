@@ -829,8 +829,8 @@ I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_usart.h)(0x61CC2
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
-F (..\gd32f30x_it.c)(0x69D37CEB)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\gd32f30x_it.o --omf_browse .\objects\gd32f30x_it.crf --depend .\objects\gd32f30x_it.d)
-I (..\gd32f30x_it.h)(0x61CC2166)
+F (..\gd32f30x_it.c)(0x69D38AB2)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\gd32f30x_it.o --omf_browse .\objects\gd32f30x_it.crf --depend .\objects\gd32f30x_it.d)
+I (..\gd32f30x_it.h)(0x69D39071)
 I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
 I (..\..\Firmware\CMSIS\core_cm4.h)(0x61CC215E)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
@@ -863,15 +863,17 @@ I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_wwdgt.h)(0x61CC2
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
-I (..\main.h)(0x69D345CA)
+I (..\main.h)(0x69D3904F)
 I (..\systick.h)(0x61CC2166)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
-I (..\RCU.h)(0x69D3454A)
+I (..\rcu.h)(0x69D3454A)
 I (..\USART.h)(0x69D23BB0)
-F (..\gd32f30x_it.h)(0x61CC2166)()
+I (..\adc.h)(0x69D38FFE)
+I (..\GPIO.h)(0x69D39042)
+F (..\gd32f30x_it.h)(0x69D39071)()
 F (..\gd32f30x_libopt.h)(0x61CC2166)()
-F (..\main.c)(0x69D37BB4)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
-I (..\main.h)(0x69D345CA)
+F (..\main.c)(0x69D39072)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\main.h)(0x69D3904F)
 I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
 I (..\..\Firmware\CMSIS\core_cm4.h)(0x61CC215E)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
@@ -906,9 +908,11 @@ I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC21
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
 I (..\systick.h)(0x61CC2166)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
-I (..\RCU.h)(0x69D3454A)
+I (..\rcu.h)(0x69D3454A)
 I (..\USART.h)(0x69D23BB0)
-F (..\main.h)(0x69D345CA)()
+I (..\adc.h)(0x69D38FFE)
+I (..\GPIO.h)(0x69D39042)
+F (..\main.h)(0x69D3904F)()
 F (..\readme.txt)(0x69D370BA)()
 F (..\systick.c)(0x61CC2166)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\systick.o --omf_browse .\objects\systick.crf --depend .\objects\systick.d)
 I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
@@ -984,9 +988,9 @@ I (..\..\..\4.ADC0_item3\Project\systick.h)(0x61CC2166)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
 I (..\..\..\4.ADC0_item3\Project\RCU.h)(0x69D27A37)
 F (..\..\..\4.ADC0_item3\Project\USART.h)(0x69D23BB0)()
-F (..\..\..\4.ADC0_item3\Project\RCU.c)(0x69D37D41)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\rcu.o --omf_browse .\objects\rcu.crf --depend .\objects\rcu.d)
-I (..\..\..\4.ADC0_item3\Project\RCU.h)(0x69D27A37)
-I (..\..\..\4.ADC0_item3\Project\main.h)(0x69D333A9)
+F (..\rcu.c)(0x69D3887D)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\rcu.o --omf_browse .\objects\rcu.crf --depend .\objects\rcu.d)
+I (..\RCU.h)(0x69D3454A)
+I (..\main.h)(0x69D3904F)
 I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
 I (..\..\Firmware\CMSIS\core_cm4.h)(0x61CC215E)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
@@ -1019,7 +1023,91 @@ I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_wwdgt.h)(0x61CC2
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC215C)
 I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
-I (..\..\..\4.ADC0_item3\Project\systick.h)(0x61CC2166)
+I (..\systick.h)(0x61CC2166)
 I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
-I (..\..\..\4.ADC0_item3\Project\USART.h)(0x69D23BB0)
-F (..\..\..\4.ADC0_item3\Project\RCU.h)(0x69D27A37)()
+I (..\USART.h)(0x69D23BB0)
+I (..\adc.h)(0x69D38FFE)
+I (..\GPIO.h)(0x69D39042)
+F (..\rcu.h)(0x69D3454A)()
+F (..\adc.c)(0x69D390EA)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (..\adc.h)(0x69D38FFE)
+I (..\main.h)(0x69D3904F)
+I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x61CC215E)
+I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
+I (..\..\Firmware\CMSIS\core_cmInstr.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\core_cmFunc.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\core_cm4_simd.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\system_gd32f30x.h)(0x61CC215E)
+I (..\gd32f30x_libopt.h)(0x61CC2166)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_rcu.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_adc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_can.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_crc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_ctc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dac.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dbg.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dma.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exti.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_fmc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_fwdgt.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_gpio.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_i2c.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_pmu.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_bkp.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_rtc.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_sdio.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_spi.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_timer.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_usart.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_wwdgt.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
+I (..\systick.h)(0x61CC2166)
+I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
+I (..\rcu.h)(0x69D3454A)
+I (..\USART.h)(0x69D23BB0)
+I (..\GPIO.h)(0x69D39042)
+F (..\adc.h)(0x69D38FFE)()
+F (..\GPIO.c)(0x69D390D8)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\Firmware\CMSIS -I ..\..\Firmware\CMSIS\GD\GD32F30x\Include -I ..\..\Firmware\GD32F30x_standard_peripheral\Include -I ..\-ID:\Workspace\Keil_v5\ARM\PACK\GigaDevice\GD32F30x_DFP\2.2.1\Device\Include-ID:\Workspace\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="533" -DGD32F30X_HD -DGD32F30X_HD -D__FPU_PRESENT-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\GPIO.h)(0x69D39042)
+I (..\main.h)(0x69D3904F)
+I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\gd32f30x.h)(0x61D510F4)
+I (..\..\Firmware\CMSIS\core_cm4.h)(0x61CC215E)
+I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E2EB2)
+I (..\..\Firmware\CMSIS\core_cmInstr.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\core_cmFunc.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\core_cm4_simd.h)(0x61CC215E)
+I (..\..\Firmware\CMSIS\GD\GD32F30x\Include\system_gd32f30x.h)(0x61CC215E)
+I (..\gd32f30x_libopt.h)(0x61CC2166)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_rcu.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_adc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_can.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_crc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_ctc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dac.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dbg.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_dma.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exti.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_fmc.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_fwdgt.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_gpio.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_i2c.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_pmu.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_bkp.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_rtc.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_sdio.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_spi.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_timer.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_usart.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_wwdgt.h)(0x61CC215E)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_misc.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_enet.h)(0x61CC215C)
+I (..\..\Firmware\GD32F30x_standard_peripheral\Include\gd32f30x_exmc.h)(0x61CC215E)
+I (..\systick.h)(0x61CC2166)
+I (D:\Workspace\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E2EB2)
+I (..\rcu.h)(0x69D3454A)
+I (..\USART.h)(0x69D23BB0)
+I (..\adc.h)(0x69D38FFE)
+F (..\GPIO.h)(0x69D39042)()
